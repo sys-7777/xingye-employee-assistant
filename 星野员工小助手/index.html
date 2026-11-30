@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>星野员工小助手</title>
+    <link rel="stylesheet" href="static/style.css">
+  </head>
+  <body>
+    <main class="app-shell">
+      <header>
+        <p class="eyebrow">RAG · 员工手册知识库</p>
+        <h1>星野员工小助手</h1>
+        <p class="subtitle">为你检索员工手册中的相关规定，并附上可核对的来源。</p>
+      </header>
+      <section class="setup-card" id="setup-card" hidden>
+        <strong>开始前请先导入你的内部知识库</strong>
+        <p>将自有制度按 Markdown 文件放入 <code>knowledge/entries/</code>，或设置 <code>XINGYE_KNOWLEDGE_DIR</code> 指向该目录后重启服务。你的知识文件默认不会被提交到公开仓库。</p>
+      </section>
+      <section class="chat" aria-live="polite">
+        <div class="message assistant">你好！你可以问我考勤、休假、报销、绩效、IT 权限或离职交接相关的问题。</div>
+      </section>
+      <form class="question-form">
+        <label for="question">你的问题</label>
+        <div class="input-row">
+          <input id="question" name="question" placeholder="例如：忘记打卡可以补几次？" autocomplete="off" required>
+          <button type="submit">提问</button>
+        </div>
+      </form>
+      <p class="notice">回答仅依据当前导入的员工手册；制度以公司正式发布版本为准。</p>
+    </main>
+    <template id="answer-template">
+      <div class="message assistant">
+        <div class="answer-text"></div>
+        <details class="sources"><summary>查看检索来源</summary><div class="source-list"></div></details>
+      </div>
+    </template>
+    <script src="static/app.js"></script>
+  </body>
+</html>

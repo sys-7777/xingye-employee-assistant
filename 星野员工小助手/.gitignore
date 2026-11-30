@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+.venv/
+.vs/
+
+# 企业内部知识不应提交到公开仓库。
+knowledge/entries/*.md

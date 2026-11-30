@@ -1,0 +1,23 @@
+:root { color-scheme: light; font-family: "Microsoft YaHei", system-ui, sans-serif; color: #18313b; background: #f4f7f8; }
+* { box-sizing: border-box; }
+body { margin: 0; min-height: 100vh; display: grid; place-items: center; }
+.app-shell { width: min(760px, calc(100% - 32px)); margin: 32px 0; background: #fff; border: 1px solid #dce6e7; border-radius: 20px; box-shadow: 0 16px 45px #16343a14; overflow: hidden; }
+header { padding: 30px 34px 22px; background: linear-gradient(135deg, #e6f5f2, #f7fbf7); border-bottom: 1px solid #dce6e7; }
+.eyebrow { margin: 0; color: #168575; font-size: 13px; font-weight: 700; letter-spacing: .06em; }
+h1 { margin: 8px 0; font-size: clamp(26px, 5vw, 36px); }
+.subtitle, .notice { color: #587078; line-height: 1.6; }
+.subtitle { margin: 0; }
+.setup-card { margin: 20px 34px 0; padding: 15px 17px; border: 1px solid #e8c66e; border-radius: 12px; background: #fff9e7; color: #67521c; line-height: 1.6; }
+.setup-card p { margin: 6px 0 0; font-size: 14px; } .setup-card code { color: #334d53; }
+.chat { min-height: 280px; max-height: 52vh; overflow-y: auto; padding: 24px 34px; display: grid; gap: 14px; align-content: start; }
+.message { max-width: 88%; padding: 14px 16px; border-radius: 14px; line-height: 1.7; white-space: pre-wrap; }
+.assistant { background: #eff6f5; border: 1px solid #d7e9e6; justify-self: start; }
+.user { background: #147b6c; color: #fff; justify-self: end; }
+.question-form { padding: 0 34px 20px; }
+label { display: block; margin-bottom: 8px; font-weight: 700; }
+.input-row { display: flex; gap: 10px; }
+input { min-width: 0; flex: 1; border: 1px solid #b9cdce; border-radius: 10px; padding: 12px; font: inherit; }
+button { border: 0; border-radius: 10px; padding: 0 20px; background: #147b6c; color: #fff; font: inherit; font-weight: 700; cursor: pointer; }
+.notice { margin: 0; padding: 16px 34px 24px; font-size: 13px; border-top: 1px solid #edf1f1; }
+.sources { margin-top: 12px; font-size: 13px; color: #41626a; } .sources summary { cursor: pointer; } .source-list { display: grid; gap: 8px; margin-top: 9px; } .source-list article { background: #fff; padding: 9px; border-radius: 8px; } .source-list p { margin: 4px 0 0; white-space: pre-wrap; }
+@media (max-width: 520px) { .app-shell { width: 100%; margin: 0; min-height: 100vh; border-radius: 0; } header, .chat, .question-form, .notice { padding-left: 20px; padding-right: 20px; } .setup-card { margin-left: 20px; margin-right: 20px; } .message { max-width: 96%; } button { padding: 0 14px; } }
